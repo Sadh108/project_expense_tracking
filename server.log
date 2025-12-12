@@ -1,0 +1,66 @@
+2025-12-11 17:44:20,208 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-11 17:45:51,747 - name - INFO - delete_expenses_for_date called with 2024-08-28
+2025-12-11 17:45:51,836 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 17:46:11,817 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 17:47:59,520 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 17:48:23,779 - name - INFO - delete_expenses_for_date called with 2024-08-28
+2025-12-11 17:48:23,822 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:41:19,625 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 18:41:29,988 - name - INFO - fetch_expense_for_date called with 2024-08-24
+2025-12-11 18:41:39,078 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 18:42:42,687 - name - INFO - delete_expenses_for_date called with 2024-08-06
+2025-12-11 18:42:42,716 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:42:42,731 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:42:42,743 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:42:42,755 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:42:55,109 - name - INFO - delete_expenses_for_date called with 2024-08-06
+2025-12-11 18:42:55,121 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:42:55,134 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 18:59:41,007 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 19:01:20,474 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 19:06:48,091 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 19:09:58,029 - name - INFO - delete_expenses_for_date called with 2024-08-06
+2025-12-11 19:09:58,057 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 19:09:58,071 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 19:12:12,683 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-11 21:04:30,917 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:04:40,455 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-11 21:23:45,829 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 21:23:58,814 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 21:24:06,489 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 21:24:14,777 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-11 21:24:40,153 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 21:24:59,444 - name - INFO - fetch_expense_for_date called with 2024-08-06
+2025-12-11 21:25:08,714 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-11 21:25:37,624 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:25:53,671 - name - INFO - fetch_expense_for_date called with 2024-08-09
+2025-12-11 21:26:07,377 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-11 21:26:16,081 - name - INFO - delete_expenses_for_date called with 2024-08-06
+2025-12-11 21:26:16,163 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 21:26:16,210 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 21:36:28,055 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:36:28,055 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:36:28,129 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:36:28,129 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:41:51,805 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:41:51,805 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:41:51,876 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:41:51,876 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:47:58,742 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:47:58,818 - server - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:48:40,445 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:48:40,445 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:48:40,516 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:48:40,516 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:50:05,224 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:50:05,224 - name - INFO - fetch_expense_for_date called with 2024-08-02
+2025-12-11 21:50:05,262 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:50:05,262 - name - INFO - GET response for 2024-08-02: [{'id': 3, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Entertainment', 'notes': 'Movie tickets'}, {'id': 4, 'expense_date': datetime.date(2024, 8, 2), 'amount': 150.0, 'category': 'Shopping', 'notes': 'New shoes'}, {'id': 11, 'expense_date': datetime.date(2024, 8, 2), 'amount': 400.0, 'category': 'Food', 'notes': 'Groceries for the week'}, {'id': 12, 'expense_date': datetime.date(2024, 8, 2), 'amount': 80.0, 'category': 'Entertainment', 'notes': 'Concert tickets'}, {'id': 13, 'expense_date': datetime.date(2024, 8, 2), 'amount': 100.0, 'category': 'Shopping', 'notes': 'Clothes'}, {'id': 14, 'expense_date': datetime.date(2024, 8, 2), 'amount': 50.0, 'category': 'Other', 'notes': 'Gasoline'}]
+2025-12-11 21:50:15,166 - name - INFO - delete_expenses_for_date called with 2024-08-06
+2025-12-11 21:50:15,166 - name - INFO - delete_expenses_for_date called with 2024-08-06
+2025-12-11 21:50:15,263 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 21:50:15,263 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 21:50:15,311 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 21:50:15,311 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 21:50:15,347 - name - INFO - Updated expenses for date 2024-08-06 with 2 item(s).
+2025-12-11 21:50:15,347 - name - INFO - Updated expenses for date 2024-08-06 with 2 item(s).

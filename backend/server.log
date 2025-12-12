@@ -1,0 +1,30 @@
+2025-12-11 17:11:20,454 - db_helper - INFO - fetch_expenses_summary called with start:2024-08-1, end:2024-08-5
+2025-12-11 17:12:43,255 - db_helper - INFO - fetch_expense_for_date called with 2024-09-30
+2025-12-11 17:12:43,405 - db_helper - INFO - fetch_expenses_summary called with start:2024-08-1, end:2024-08-5
+2025-12-11 21:18:39,785 - name - INFO - fetch_expense_for_date called with 2024-09-30
+2025-12-11 21:20:41,294 - name - INFO - fetch_expense_for_date called with 2024-09-30
+2025-12-11 21:20:41,403 - name - INFO - fetch_expenses_summary called with start:2024-08-1, end:2024-08-5
+2025-12-11 21:34:18,033 - name - INFO - fetch_expense_for_date called with 2024-09-30
+2025-12-11 21:34:18,220 - name - INFO - fetch_expenses_summary called with start:2024-08-1, end:2024-08-5
+2025-12-11 23:47:01,132 - name - INFO - fetch_expenses_summary called with start:2024-08-01, end:2024-08-05
+2025-12-11 23:52:12,249 - name - INFO - delete_expenses_for_date called with 2024-08-01
+2025-12-11 23:52:12,492 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 23:52:12,565 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-11 23:52:20,064 - name - INFO - fetch_expenses_summary called with start:2024-08-01, end:2024-08-05
+2025-12-11 23:59:50,696 - name - INFO - fetch_expenses_summary called with start:2024-08-01, end:2024-08-05
+2025-12-12 00:21:06,328 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:21:06,329 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:21:11,592 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:21:22,047 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:21:24,197 - name - INFO - fetch_expenses_summary called with start:2024-08-01, end:2024-08-05
+2025-12-12 00:22:02,767 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:22:04,923 - name - INFO - delete_expenses_for_date called with 2024-08-01
+2025-12-12 00:22:05,004 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-12 00:22:05,045 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-12 00:22:05,081 - name - INFO - insert_expense called with {expense_date}, amount:{amount}, category:{category}, notes:{notes}
+2025-12-12 00:22:18,264 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:22:19,599 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:22:21,759 - name - INFO - fetch_expenses_summary called with start:2024-08-01, end:2024-08-01
+2025-12-12 00:29:05,184 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:29:15,782 - name - INFO - fetch_expense_for_date called with 2024-08-01
+2025-12-12 00:29:17,945 - name - INFO - fetch_expenses_summary called with start:2024-08-01, end:2024-08-05
